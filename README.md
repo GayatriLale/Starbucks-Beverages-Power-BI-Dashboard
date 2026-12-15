@@ -1,5 +1,6 @@
 **Starbucks Beverages Analysis
 **
+
 **Project Overview**
 
  This project focuses on analyzing Starbucks beverage data using Power BI.
@@ -9,6 +10,7 @@
 - Microsoft Power BI
 - Data Visualization
 - Data Analysis
+
 
 **Project Objective**
 
@@ -20,6 +22,7 @@
 - Sales Analysis
 - Charts and Visualizations
 - Business Insights
+
 
 **Author**
 
