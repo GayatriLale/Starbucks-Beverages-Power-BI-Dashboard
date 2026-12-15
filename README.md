@@ -1,6 +1,7 @@
 Starbucks Beverages Analysis
 
 Project Overview
+
  This project focuses on analyzing Starbucks beverage data using Power BI.
 
 Tools Used
@@ -9,6 +10,7 @@ Tools Used
 - Data Analysis
 
 Project Objective
+
  To analyze beverage sales data and understand sales performance through interactive dashboards.
 
 Key Features
